@@ -2,11 +2,12 @@ Welcome to the STEP-NC-to-GCODE-Adapter wiki!
 
 How to open and execute the p21 adapter. 
 1. Download the updated adapter (all files) from
-https://github.com/meduag/STEP-NC-to-GCODE-Adapter 
+**Link >> ** [STEP-NC-to-GCODE-Adapter ](http://adf.ly/1lyTEw)
 
 ![Download Project](https://s-media-cache-ak0.pinimg.com/originals/d0/8f/b9/d08fb9935ccb5409fec7c74fddded257.jpg)
 
-2. Download and Install Eclipse  
+2. Download and Install Eclipse
+**Link >> ** [eclipse.org](http://adf.ly/1lyTJN)
 
 ![Download Eclipse](https://s-media-cache-ak0.pinimg.com/originals/58/fb/ee/58fbeeaed42b2c897f03c3ad74cc1f7f.jpg)
 
@@ -58,3 +59,6 @@ p21”.
 10. Execute a java project and done! 
 
 ![Done](https://s-media-cache-ak0.pinimg.com/originals/5c/0c/4e/5c0c4e6313fb7f09f3edf56aa07507d5.jpg)
+
+For maore information visit
+**Link >>** [Youtube channel](www.youtube.com/user/meduag)
